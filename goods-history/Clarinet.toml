@@ -1,0 +1,11 @@
+[project]
+name = "goods-history"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.secondhand]
+path = "contracts/secondhand.clar"
+depends_on = []
